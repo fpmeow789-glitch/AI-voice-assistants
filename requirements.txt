@@ -3,4 +3,5 @@ google-genai
 SpeechRecognition
 gTTS
 python-dotenv
+PyAudio
 edge-tts
